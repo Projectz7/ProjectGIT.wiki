@@ -1,2 +1,1 @@
-Bom Dia Alexandre, Cravei o Via com a Data do mês passado, 25/11/2022, mas deixei em vermelho para se for ter alteração. Tem 3 novas possibilidades de resultados que deixei em vermelho. O resultado 0 (é quando o bj tem a data da baixa de garantia, mas não tem o motivo da baixa), "não sei se deixa no relatório constando em 0 o resultado ou deleta, mas estão lá".
-(Publicações do Pan não tem bases de dados no TablePlus, pode não estar atualizando mesmo).
+1

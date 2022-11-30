@@ -1,3 +1,7 @@
+
+* * **SwiftShader 3.0, E-GPU Virtual** 
+* http://www.2shared.com/file/nRCIZUyS/SwiftShader_30__x64_.html
+
 * **Vários mouses** 
 * https://pluralinput.com/index-old.html
 * **Virtual Box**

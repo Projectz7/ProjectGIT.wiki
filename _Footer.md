@@ -1,3 +1,5 @@
+* * **Funções para Programação**
+* https://www.w3schools.com/html/default.asp
 
 * * **SwiftShader 3.0, E-GPU Virtual** 
 * http://www.2shared.com/file/nRCIZUyS/SwiftShader_30__x64_.html
